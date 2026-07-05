@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- Streamlit local secrets (never commit these) ---
+.streamlit/secrets.toml
+
+# --- Logs ---
+*.log
+
+# NOTE: Do NOT add *.pkl or *.csv here.
+# HeartDisease.pkl, scaler.pkl, final_feature.pkl, numeric_col.pkl, and heart.csv
+# must be committed — Streamlit Community Cloud needs them in the repo to run.
